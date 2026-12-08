@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#062a43" />
+    <title>TankHop — one aquarium, many windows</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="tank" aria-label="A shared aquarium"></canvas>
+      <div class="water-shade"></div>
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="TankHop home">
+          <span class="brand-mark" aria-hidden="true">◉</span>
+          <span>TANK<span class="brand-hop">HOP</span></span>
+        </a>
+        <div class="topbar-note"><span class="live-dot"></span> ONE AQUARIUM, MANY WINDOWS</div>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Toggle day and night">☼</button>
+      </header>
+      <main class="content">
+        <section class="intro">
+          <p class="eyebrow">A LITTLE WINDOW MAGIC</p>
+          <h1>Your tank has<br /><span>no borders.</span></h1>
+          <p class="description">Open TankHop in a couple of windows. Line them up, then watch the fish swim right across the edges.</p>
+          <div class="controls">
+            <label class="slider-control">
+              <span class="control-heading"><span>FISH IN THE TANK</span><strong id="fish-count-value">8</strong></span>
+              <input id="fish-count" type="range" min="1" max="24" value="8" />
+            </label>
+            <label class="slider-control">
+              <span class="control-heading"><span>SWIM SPEED</span><strong id="speed-value">1.0×</strong></span>
+              <input id="speed" type="range" min="0.4" max="2.4" step="0.1" value="1" />
+            </label>
+          </div>
+          <div class="hint"><span class="hint-icon">✦</span><span>Tap anywhere in the water to sprinkle a little food.</span></div>
+          <a class="demo-link" href="#how-to-demo">HOW TO SET UP YOUR TANK <span>↓</span></a>
+        </section>
+        <aside class="hud" aria-live="polite">
+          <div class="hud-heading"><span class="live-dot"></span> TANK STATUS</div>
+          <div class="hud-stats">
+            <div><span class="hud-label">THIS WINDOW</span><strong id="local-fish-count">0 <small>fish</small></strong></div>
+            <div><span class="hud-label">CONNECTED</span><strong id="window-count">1 <small>window</small></strong></div>
+          </div>
+          <div class="window-id">WINDOW <span id="window-id">CONNECTING…</span></div>
+          <div id="leader-badge" class="leader-badge"><span>✦</span> LEADER</div>
+        </aside>
+        <section class="debug-panel" aria-label="Window layout debugger">
+          <div class="debug-header"><span>WINDOW MAP</span><span id="debug-status">DISCOVERING WINDOWS</span></div>
+          <div id="window-map" class="window-map"></div>
+        </section>
+        <section id="how-to-demo" class="demo-card">
+          <span class="demo-step">01 / THE SETUP</span>
+          <span>Open this page in 2 windows and place them side by side.</span>
+          <span class="demo-step">02 / THE MAGIC</span>
+          <span>Fish, controls, and snack time are shared across your windows.</span>
+        </section>
+      </main>
+      <footer class="footer"><span>MADE FOR THE SPACE BETWEEN WINDOWS</span><span>FRESH WATER, SHARED EVERYWHERE <i>✦</i></span></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
